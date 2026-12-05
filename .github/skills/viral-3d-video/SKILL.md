@@ -24,4 +24,10 @@ Use references for broad techniques, not copied characters, scripts, or shots.
 3. For Blender production, supply runnable Python for the requested Blender version. Use a fresh scene, built-in shapes and materials by default, explicit camera and lighting, and keyframed motion. Warn before clearing a scene. Set the requested aspect ratio and resolution, frame rate, frame range, and output path. Include preview and final render steps; never claim a render succeeded unless verified.
 4. For loops, match framing, position and direction of motion across the cut; avoid rendering a duplicate endpoint. End with a phone-size preview checklist: first-frame clarity, silhouette, caption margins, timing, and loop seam. When audience testing is requested, suggest two openings appropriate to the format; do not promise virality.
 
+## Character-led animation
+
+When a brief calls for a recurring cartoon cast, design original silhouettes before writing the prompts. A useful option is a large rounded head, simple graphic eyes and brows, a compact colored torso, and thin jointed limbs against a dimensional set. Give each lead a different silhouette, palette, and signature prop. Keep facial features legible at phone size; light faces softly and ground feet with contact shadows.
+
+Direct acting per beat, not just camera motion. Name who looks where, what triggers the gesture, the anticipation pose, the action, and the held reaction. Let the eyes lead the head turn. Stagger reactions between cast members; do not make everyone move at once. For AI shots reuse the same original model sheet and start/end poses. For Blender, parent facial controls to the head, articulate elbows and knees, and keep planted feet still. Preview one short silent acting test before rendering a longer sequence.
+
 Example beat map: 0–2s a mug rises away from a robot's hand; 2–6s the room floats but its boots stay planted; 6–10s it turns off its magnetic boots; 10–12s it bumps the mug back onto the opening trajectory.
