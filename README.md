@@ -1,7 +1,12 @@
 # Viral 3D Video Skill
 
-A Copilot agent skill for original vertical 3D shorts across comedy, science, and surreal storytelling. It produces shot plans, AI video prompts, or Blender scripts, not hosted video renders.
+A Copilot agent skill for original 3D videos: character stories, silent comedy, cinematic trailers, product ads, tutorials, documentaries, music visuals, abstract loops, and more. It produces shot plans, AI video prompts, or Blender scripts, not hosted video renders.
 
 Open this repository in VS Code with Copilot agent skills enabled, or copy [.github/skills/viral-3d-video](.github/skills/viral-3d-video) into the same location in an existing project. For another assistant, provide the [skill instructions](.github/skills/viral-3d-video/SKILL.md) as context.
 
 **Try:** “Use viral-3d-video to make a 12-second looping Blender short about a robot whose shadow is late. Give me the timed shots and runnable script.”
+
+Other briefs to try:
+- A 30-second widescreen fantasy trailer with no dialogue.
+- A 15-second sneaker ad showing the sole flex on landing.
+- An eight-bar music visualizer with one color change per downbeat.
