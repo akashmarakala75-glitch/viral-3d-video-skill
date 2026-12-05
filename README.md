@@ -12,3 +12,7 @@ Other briefs to try:
 - An eight-bar music visualizer with one color change per downbeat.
 
 **Full episode example:** Use viral-3d-video to write a 70-second vertical mystery about two rooftop neighbors whose telescope points at yesterday. Keep their outfits consistent. Include timed dialogue, listener reactions, speaker-labeled captions, and one cutaway that reveals the clue.
+
+## Antigravity: 3D Cartoon Animation Studio
+
+Open [the complete skill](.agents/skills/3d-cartoon-animation-studio/SKILL.md) for character acting, storyboards, model-specific prompts, and video delivery. Use this repository as an Antigravity workspace, or copy the entire `3d-cartoon-animation-studio` folder into `~/.gemini/config/skills/` for local global use. Invoke `/3d-cartoon-animation-studio` and describe your scene.
