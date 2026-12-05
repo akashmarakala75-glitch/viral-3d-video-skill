@@ -24,6 +24,10 @@ Use references for broad techniques, not copied characters, scripts, or shots.
 3. For Blender production, supply runnable Python for the requested Blender version. Use a fresh scene, built-in shapes and materials by default, explicit camera and lighting, and keyframed motion. Warn before clearing a scene. Set the requested aspect ratio and resolution, frame rate, frame range, and output path. Include preview and final render steps; never claim a render succeeded unless verified.
 4. For loops, match framing, position and direction of motion across the cut; avoid rendering a duplicate endpoint. End with a phone-size preview checklist: first-frame clarity, silhouette, caption margins, timing, and loop seam. When audience testing is requested, suggest two openings appropriate to the format; do not promise virality.
 
+## Deliver the video file
+
+Treat “make/create a video” as a request for a playable file unless the user asks only for ideas, code, or a preview. Use the available renderer or the studio's export action and wait for encoding to finish. Save the actual media in a persistent output folder. Prefer H.264 MP4 with AAC if audio is intended. A localhost studio URL, canvas preview, script, or export button is not a finished video. Verify the saved file decodes, has the requested duration and dimensions, and includes the intended audio. Link or attach the verified file first; preview links and sources are optional extras. If export fails or no renderer is available, state that no new video was produced and give the specific blocker; never substitute an old episode or relabel a preview as an export.
+
 ## Character-led animation
 
 When a brief calls for a recurring cartoon cast, design original silhouettes before writing the prompts. A useful option is a large rounded head, simple graphic eyes and brows, a compact colored torso, and thin jointed limbs against a dimensional set. Give each lead a different silhouette, palette, and signature prop. Keep facial features legible at phone size; light faces softly and ground feet with contact shadows.
