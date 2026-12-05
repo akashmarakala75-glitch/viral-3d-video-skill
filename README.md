@@ -10,3 +10,5 @@ Other briefs to try:
 - A 30-second widescreen fantasy trailer with no dialogue.
 - A 15-second sneaker ad showing the sole flex on landing.
 - An eight-bar music visualizer with one color change per downbeat.
+
+**Full episode example:** Use viral-3d-video to write a 70-second vertical mystery about two rooftop neighbors whose telescope points at yesterday. Keep their outfits consistent. Include timed dialogue, listener reactions, speaker-labeled captions, and one cutaway that reveals the clue.
