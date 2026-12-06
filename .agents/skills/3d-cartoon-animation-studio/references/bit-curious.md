@@ -1,17 +1,21 @@
 # Bit Curious — series production rules
 
-## Lock the presenter before production
+## Lock the series look, not one presenter
 
-One original stylized 3D young explorer presents every Reel and YouTube episode. Oversized expressive round head, tousled brown hair, large brown eyes, grey hoodie, small backpack. He is curious, intelligent and energetic. Record the approved reference sheet, model and rig versions, face and body proportions, palette, materials, voice ID or actor, delivery sample and speaking style. Reuse them; do not substitute another host, outfit or voice. If approval assets are missing, prepare the brief but request the assets or establish an approved master before claiming continuity. For generated shots supply the actual approved reference; for local renders reuse the same model and rig.
+Cast original characters to suit each story. No single identity, outfit, voice or exact model is required in every episode. A rooftop explorer and a train conductor can be different people while clearly belonging to Bit Curious.
+
+Keep a series model sheet: oversized round head, compact rounded torso, slim articulated limbs, and consistent head-to-body and hand-to-arm proportions. Match the facial construction (simple expressive eyes, readable eyebrows and mouth shapes), silhouette, contour treatment, materials and movement style. Compare new cast sheets side by side at the same scale. Differentiate people through hair, wardrobe, accessories, voice and personality rather than switching to blocky or photoreal anatomy.
+
+Lock each selected character's own reference, model/rig version, proportions, colors, costume and voice across connected shots, parts and the corresponding YouTube cut. If that character returns later, reuse their reference. The grey hoodie and backpack belong to the explorer, not to every new character.
 
 He addresses the viewer, makes a prediction, demonstrates it and reacts to the result. Make dialogue visible in his mouth, eyes, brow, head and purposeful hand gestures. Plan a walk, turn, point or prop interaction where it helps explain the idea. Drive mouth poses from the final voice take and check closures, stressed syllables and stillness during pauses. Do not replace him with an invisible primary narrator. Aim for him to be visible in roughly 60–75% of the Reel where practical: divide the union of presenter-visible intervals by total runtime, not the number of shots. Use full-screen demonstrations for things he cannot show as clearly on camera.
 
 ## Episode order and edit
 
-- **Episode 001:** No recap. Open immediately with the explorer in action, introduce his personality, deliver a visual hook, a connected demonstration and a scientific payoff. He ends with a teaser for the confirmed Episode 002 topic.
+- **Episode 001:** No recap. Open immediately with the chosen lead in action, introduce his personality, deliver a visual hook, a connected demonstration and a scientific payoff. He ends with a teaser for the confirmed Episode 002 topic.
 - **Episode 002 onward:** Open with 3–5 seconds cut from the actual approved preceding Reel. Log the source episode, file/version and source in/out points. Pick moments that recall the discovery; use accelerated clips, speed ramps, quick cuts and a brief recap sting. Cut back to the presenter; give him one specific bridge from the previous result to the new question. Follow with the new hook, explanation, visual payoff and confirmed next-topic teaser. This Reel must resolve its own promise before the teaser. Target roughly 60–90 seconds all-in.
 - Read episode order and titles from the approved series archive. An illustrative recap is not evidence of what Episode 001 contained. Do not renumber existing episodes, invent earlier discoveries or generate lookalike footage as a substitute. If the previous master is missing, request it, mark the recap pending and do not approve a final cut. If the next topic is unconfirmed, flag the teaser for confirmation rather than making a promise.
-- **YouTube:** Use the same presenter, voice, rig, locations, props and discoveries. Expand the same investigation through longer interactions, additional scientific visualizations and environmental storytelling. Board it as a connected widescreen film, not a stretched Reel or a different show.
+- **YouTube:** Use the corresponding Reel?s cast, character references, voices, rig, locations, props and discoveries. Expand the same investigation through longer interactions, additional scientific visualizations and environmental storytelling. Board it as a connected widescreen film, not a stretched Reel or a different show.
 
 ## Scene card (fill every field for every scene)
 
@@ -32,7 +36,7 @@ Choose a match cut, camera follow, movement, object, POV or environmental transi
 
 ## Master prompt for presenter shots
 
-Create a high-quality original stylized 3D animated science documentary featuring the exact same recurring Bit Curious presenter. The presenter has an oversized expressive round head, tousled brown hair, large expressive brown eyes, a grey hoodie and a small backpack. Preserve identical facial features, hairstyle, outfit, body proportions, materials and colours from the approved character reference.
+Create an original stylized 3D Bit Curious scene featuring [character name and approved reference for this story]. Use the series body template: oversized round head, compact rounded torso, slim limbs and expressive graphic features. Preserve this character's own face, hairstyle, outfit, proportions, materials and colors across their shots. Substitute the actual approved description and available reference before sending the prompt.
 
 The presenter is the main on-screen storyteller. He visibly speaks the supplied dialogue with accurate lip-sync, natural blinking, expressive eyebrows, head movement and purposeful hand gestures. He looks directly at the camera when addressing viewers and physically interacts with the environment when explaining concepts.
 
@@ -40,7 +44,7 @@ Use cinematic feature-animation quality, detailed environments, physically belie
 
 Maintain visual, character, spatial and action continuity with the previous shot. Every scene must feel like part of the same animated film.
 
-Do not redesign the character. Do not replace the presenter. Do not create random alternative outfits. Do not use static poses. Do not add random text, subtitles, logos or watermarks.
+Do not redesign the character. Do not swap identities between connected shots. Do not create random alternative outfits. Do not use static poses. Do not add random text, subtitles, logos or watermarks.
 
 Use the same approved reference across the sequence. Append the filled shot card's action, exact dialogue, camera move, entry and exit states, and transition. For a full-screen demonstration, specify that the presenter is off-camera; keep his voice and the established visual universe. Add intentional karaoke captions in editing, not as model-generated text.
 
@@ -48,7 +52,7 @@ Use the same approved reference across the sequence. Append the filled shot card
 
 1. Confirm episode number, topic and scientific sources. Write the complete YouTube script, then the complete standalone Reel script for a full episode package. For single-format requests deliver the requested format.
 2. Board the presenter's actions and all incoming/outgoing links. Identify and log recap selects, confirm the next topic, lock dialogue, then build shot-specific prompts and generate/render approved shots.
-3. Compare cast, outfit, proportions, voice and rig against the approved master. Check visible presenter coverage, acting and lip-sync against the final audio. Review every transition, shot with a prop, and full-screen explanation. Confirm visuals accurately express the research. Check caption timing and cover deliverables separately for each format.
+3. Compare cast, outfit, proportions, voice and rig against the series model sheet and this story?s approved cast references. Check visible presenter coverage, acting and lip-sync against the final audio. Review every transition, shot with a prop, and full-screen explanation. Confirm visuals accurately express the research. Check caption timing and cover deliverables separately for each format.
 4. Assemble and review each final export before publishing. Verify Episode 001 opens on the presenter without recap; verify subsequent recaps use actual previous footage and lead into a spoken bridge. Confirm each ending gives both a payoff and the approved teaser. Report unreviewed motion or audio honestly, not as a pass.
 5. Archive the approved final Reel with its episode ID, file version, topic, final shot state and reusable source timecodes for the next recap. Do not overwrite or publish previously approved episodes as a side effect of updating these rules.
 

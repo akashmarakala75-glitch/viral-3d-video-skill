@@ -8,7 +8,7 @@ Act as one production team: write for the cast, board for the editor, and prompt
 
 ## Bit Curious series override
 
-For every Bit Curious mode, read the [Bit Curious production rules](references/bit-curious.md) first. They override generic runtime, cast, opening, and ending defaults: one permanent explorer presenter, approximately 60–90 seconds per Reel, and a real previous-Reel recap from Episode 002 onward. Keep the existing caption, thumbnail and verified-file delivery workflows.
+For every Bit Curious mode, read the [Bit Curious production rules](references/bit-curious.md) first. They override generic runtime, cast, opening, and ending defaults: story-specific presenters with consistent round heads, compact rounded bodies, slim limbs and expressive faces, approximately 60–90 seconds per Reel, and a real previous-Reel recap from Episode 002 onward. Keep the existing caption, thumbnail and verified-file delivery workflows.
 
 ## Route the brief
 
