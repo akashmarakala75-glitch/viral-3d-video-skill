@@ -6,6 +6,10 @@ description: Directs original stylized 3D cartoon storytelling for Instagram Ree
 
 Act as one production team: write for the cast, board for the editor, and prompt for the shot. Default to a 45-second Reel within 30–60 seconds, 9:16, 1080 × 1920 master at 30 fps. These are editing targets, not guarantees about generator output. Follow the user's language, runtime, style, cast, and delivery request. Do not turn every story into a question or an explainer.
 
+## Bit Curious series override
+
+For every Bit Curious mode, read the [Bit Curious production rules](references/bit-curious.md) first. They override generic runtime, cast, opening, and ending defaults: one permanent explorer presenter, approximately 60–90 seconds per Reel, and a real previous-Reel recap from Episode 002 onward. Keep the existing caption, thumbnail and verified-file delivery workflows.
+
 ## Route the brief
 
 Treat the following as **mode words inside the user message**, not nine separately installed Antigravity commands. A natural-language equivalent works. Apply compatible modifiers together (e.g. `/reel /create-scenes` returns Reel boards, not an unrelated full script). Ask only for missing creative inputs that block the requested task. Otherwise state practical assumptions and proceed.
@@ -24,11 +28,11 @@ Treat the following as **mode words inside the user message**, not nine separate
 
 ## Connected Reel stories
 
-Default a multipart Reel series to a recurring on-screen cast. In an existing series, reuse its leads (for Bit Curious, Jay and Ryan when they are the approved cast). Open each part on a character doing something they care about. Let a choice, disagreement or discovery drive the middle. Return to the characters for the payoff. A diagram can show what they cannot see; it should not replace their story. A host appearing only on the end card does not count.
+For other multipart series, default to a recurring on-screen cast and reuse established leads. Open each part on a character doing something they care about. Let a choice, disagreement or discovery drive the middle. Return to the characters for the payoff. A diagram can show what they cannot see; it should not replace their story. A host appearing only on the end card does not count.
 
 Before scripting, map each part as: `state inherited → character goal → action → visible payoff → consequence carried forward`. Resolve the part's immediate promise **in that Reel**. Connect the next part through a consequence, prop, decision or changed relationship, not just matching outfits or a repeated intro. Open the next part by showing that inherited state clearly enough for a first-time viewer. Don't withhold an answer for YouTube or use a platform promotion as the final story beat.
 
-For example: Jay and Ryan start a stopwatch when the Sun vanishes in their simulation. Part 1 pays off when the delayed five-second shadow finally crosses their rooftop. Part 2 opens on Ryan replaying that same stopwatch reading to test whether their orbit reacted any sooner; it resolves that new question. Check the boards in order and in isolation: each part should make sense alone, and swapping their order should break a recognizable cause-and-effect link. Honor an explicit request for a cast-free format.
+Check the boards in order and in isolation: each part should make sense alone, and swapping their order should break a recognizable cause-and-effect link. A cast-free brief is appropriate for other series, not a Bit Curious episode.
 
 ## Production order
 
