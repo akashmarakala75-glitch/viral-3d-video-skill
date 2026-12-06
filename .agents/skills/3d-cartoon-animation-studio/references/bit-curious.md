@@ -10,6 +10,16 @@ Lock each selected character's own reference, model/rig version, proportions, co
 
 He addresses the viewer, makes a prediction, demonstrates it and reacts to the result. Make dialogue visible in his mouth, eyes, brow, head and purposeful hand gestures. Plan a walk, turn, point or prop interaction where it helps explain the idea. Drive mouth poses from the final voice take and check closures, stressed syllables and stillness during pauses. Do not replace him with an invisible primary narrator. Aim for him to be visible in roughly 60–75% of the Reel where practical: divide the union of presenter-visible intervals by total runtime, not the number of shots. Use full-screen demonstrations for things he cannot show as clearly on camera.
 
+## Approved acting and sound baseline: The Train That Stole My Shadow
+
+Apply these defaults to new Bit Curious videos unless the user asks for a different treatment. Keep the acting standard, not the station plot, dialogue or cast. Character sheets guide a genuinely posed 3D model; do not animate a pasted still. A likeness study is not approval of a final character model.
+
+- **Legs and balance:** Shift the pelvis over the supporting leg before lifting the other foot. Keep the supporting sole planted in world space. Bend through the knee with a continuous trouser silhouette rather than two disconnected shapes. Let the lifted shoe settle before the weight returns.
+- **Neck and shoulders:** Let the eyes find the target before the head turns. Let the shoulders follow when the turn needs it. Check the silhouette at the deepest nod and side turn: the neck must join the jaw to the shoulders inside the collar, with no floating gap, rigid peg or collar clipping.
+- **Hands and wrists:** Give each gesture a purpose tied to a word or prop. In a point, the shoulder and bent elbow lead, the wrist turns toward the target, then the index extends while the other fingers curl. In a shrug, open the palms instead. Stagger finger motion and leave a readable hold before release. Check at phone size, not just in a close-up.
+- **Voice and music:** Default to a gentle, warm, curious delivery with short thoughts and room for reactions. Choose an original voice appropriate to the cast, not an impersonation. Use a quiet original or licensed bed; soft piano and bell tones are the approved starting palette. Lower the music under speech and let it return in pauses. Drive the mouth and the single active-word highlight from the final voice take, not the music mix.
+- **Review gate:** Inspect a planted-foot weight transfer, the strongest head turn, and the clearest hand gesture in motion. Check once muted for readability and once with sound for delivery and timing. For a targeted correction, preserve previously approved acting, camera, captions and audio outside the requested change. If playback or listening is unavailable, state what remains unverified.
+
 ## Episode order and edit
 
 - **Episode 001:** No recap. Open immediately with the chosen lead in action, introduce his personality, deliver a visual hook, a connected demonstration and a scientific payoff. He ends with a teaser for the confirmed Episode 002 topic.
