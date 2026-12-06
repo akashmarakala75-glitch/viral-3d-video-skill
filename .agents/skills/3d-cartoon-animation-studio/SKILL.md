@@ -30,6 +30,10 @@ Treat the following as **mode words inside the user message**, not nine separate
 4. Use [Generation and delivery](references/generation.md) for shot-ready prompts, provider adaptation, audio, edits, and export. Produce only the relevant stages in focused modes. For a full plan fill every stage, not just blank templates. See [The Last Bell](examples/the-last-bell.md) for an original 42-second worked plan.
 5. Check that shot intervals are contiguous, the total matches the runtime, every line fits its shot, and every visible state change has a cause. Reconcile first/last poses across cuts. If an asset drifts from its cast card, revise that shot; do not rewrite the character to match the error.
 
+## Covers and thumbnails
+
+For every publishable video output, follow [Thumbnail production](references/thumbnails.md). Plan one distinct cover per released part and a separately composed thumbnail for each full YouTube master. For an actual video request, create and verify the image files and link each beside its matching MP4. For a plan-only request, provide the cover briefs instead; do not claim images were produced.
+
 ## Delivery boundary
 
 Label what exists: **Plan**, **Prompts**, **Generated assets**, or **Rendered video**. Inventory only actual files. For an explicit request to make the video, use available authorized generation/render tools; verify the durable output before linking it. A preview URL, timeline, script, task ID or image sequence is not a finished video. If blocked, name the missing input, permission or renderer and provide a usable handoff. Never imply an API is connected just because the model was named. No web app, package installation or credentials are required to use the planning skill.
