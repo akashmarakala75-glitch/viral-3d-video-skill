@@ -22,6 +22,14 @@ Treat the following as **mode words inside the user message**, not nine separate
 | /youtube-video | Default to 16:9, 1920 × 1080 and a stated 4-minute target unless specified. Break into sequences with act timings, changes in stakes, and shot budgets; board the whole runtime rather than stretching a Reel. |
 | /reel | A self-contained vertical short: visible hook in the opening seconds, readable staging, sound-off clarity and a resolved final beat. |
 
+## Connected Reel stories
+
+Default a multipart Reel series to a recurring on-screen cast. In an existing series, reuse its leads (for Bit Curious, Jay and Ryan when they are the approved cast). Open each part on a character doing something they care about. Let a choice, disagreement or discovery drive the middle. Return to the characters for the payoff. A diagram can show what they cannot see; it should not replace their story. A host appearing only on the end card does not count.
+
+Before scripting, map each part as: `state inherited → character goal → action → visible payoff → consequence carried forward`. Resolve the part's immediate promise **in that Reel**. Connect the next part through a consequence, prop, decision or changed relationship, not just matching outfits or a repeated intro. Open the next part by showing that inherited state clearly enough for a first-time viewer. Don't withhold an answer for YouTube or use a platform promotion as the final story beat.
+
+For example: Jay and Ryan start a stopwatch when the Sun vanishes in their simulation. Part 1 pays off when the delayed five-second shadow finally crosses their rooftop. Part 2 opens on Ryan replaying that same stopwatch reading to test whether their orbit reacted any sooner; it resolves that new question. Check the boards in order and in isolation: each part should make sense alone, and swapping their order should break a recognizable cause-and-effect link. Honor an explicit request for a cast-free format.
+
 ## Production order
 
 1. State audience, promise, emotional turn, duration, master format, visual treatment and deliverable. For a factual premise, check material claims against current primary sources when possible; cite them briefly, mark unverified points, and distinguish metaphor from fact. For fiction, start with a character making a choice, not a research preamble.
